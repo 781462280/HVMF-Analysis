@@ -47,7 +47,7 @@ Consistency trend analysis + hyperbolic-distance-based abnormal cell detection
 ---
 
 ## Repository Structure
-├── data/ # [待填写] 示例数据或数据说明
+├── data/ 
 ├── src/
 │ ├── ic_features.py # IC curve construction & 6-feature extraction
 │ ├── feature_selection.py# Stepwise regression (p<0.05 in, p>0.10 out)
